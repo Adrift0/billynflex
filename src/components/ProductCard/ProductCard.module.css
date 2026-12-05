@@ -1,0 +1,143 @@
+/* src/components/ProductCard/ProductCard.module.css */
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  overflow: hidden;
+  position: relative;
+  transition: border-color .2s, box-shadow .2s, transform .2s;
+}
+
+.card:hover {
+  border-color: var(--border-bright);
+  box-shadow: 0 0 20px var(--green-glow), 0 0 40px var(--green-glow);
+  transform: translateY(-2px);
+}
+
+/* image */
+.imgWrap {
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: #0a1a0a;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .3s, filter .3s;
+  filter: saturate(.9);
+  display: block;
+}
+
+.card:hover .img {
+  transform: scale(1.05);
+  filter: saturate(1.15);
+}
+
+.placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  color: var(--text-dim);
+}
+
+.typeBadge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: rgba(0,255,65,0.12);
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: 1px;
+  padding: 2px 6px;
+  text-transform: uppercase;
+}
+
+.soldOut {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--vt);
+  font-size: 28px;
+  color: rgba(255,60,60,0.9);
+  letter-spacing: 3px;
+}
+
+/* body */
+.body {
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.name {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text);
+  line-height: 1.4;
+  letter-spacing: .3px;
+  flex: 1;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-top: auto;
+}
+
+.prices { display: flex; align-items: baseline; gap: 6px; }
+
+.price {
+  font-family: var(--vt);
+  font-size: 22px;
+  color: var(--green);
+  text-shadow: 0 0 8px var(--green-glow-strong);
+}
+
+.compareAt {
+  font-size: 11px;
+  color: var(--text-dim);
+  text-decoration: line-through;
+}
+
+.addBtn {
+  background: transparent;
+  border: 1px solid var(--border-bright);
+  color: var(--green);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 1px;
+  padding: 4px 10px;
+  transition: all var(--transition);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.addBtn:hover:not(:disabled) {
+  background: var(--green);
+  color: #000;
+  box-shadow: 0 0 10px var(--green-glow-strong);
+}
+
+.addBtn:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
