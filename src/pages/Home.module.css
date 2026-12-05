@@ -1,170 +1,85 @@
 /* src/pages/Home.module.css */
+.main { flex: 1; display: flex; flex-direction: column; gap: 56px; padding-bottom: 40px; position: relative; z-index: 1; }
+.section { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.shelves { display: flex; flex-direction: column; gap: 56px; }
 
-.main {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  position: relative;
-}
-
-/* ── Grid perspective background ──────────────────── */
-.gridBg {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-  z-index: 0;
-}
-.gridBg::before {
-  content: '';
-  position: absolute;
-  bottom: -20%;
-  left: 50%;
-  width: 300%;
-  height: 200%;
-  background-image:
-    linear-gradient(rgba(0,255,65,0.18) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0,255,65,0.18) 1px, transparent 1px);
-  background-size: 60px 60px;
-  transform: translateX(-50%) perspective(600px) rotateX(60deg);
-  transform-origin: bottom center;
-}
-.gridBg::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(ellipse at 50% 100%, rgba(0,255,65,0.1) 0%, transparent 65%),
-    linear-gradient(to bottom, var(--bg) 0%, transparent 30%, transparent 70%, var(--bg) 100%);
-}
-
-/* ── Hero ──────────────────────────────────────────── */
+/* Hero */
 .hero {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 340px;
-  padding: 60px 20px 40px;
-  text-align: center;
+  max-width: 1200px; width: 100%; margin: 0 auto; padding: 48px 20px 0;
+  display: grid; grid-template-columns: minmax(220px, 0.8fr) 1.2fr; gap: 40px; align-items: center;
 }
-
-.heroContent { display: flex; flex-direction: column; align-items: center; gap: 12px; }
-
-.heroLabel {
-  font-size: 11px;
-  letter-spacing: 3px;
-  color: var(--text-dim);
+.shieldWrap { display: flex; justify-content: center; position: relative; }
+.shieldWrap::before {
+  content: ""; position: absolute; inset: 10% 15%;
+  background: radial-gradient(circle, rgba(0,255,65,0.35), transparent 70%);
+  filter: blur(30px);
 }
-
-.heroTitle {
-  font-family: var(--vt);
-  font-size: clamp(52px, 11vw, 100px);
-  letter-spacing: 6px;
-  line-height: 1;
-  text-shadow: 0 0 24px var(--green), 0 0 60px rgba(0,255,65,.3);
-  margin: 0;
+.shield {
+  position: relative; width: 100%; max-width: 380px; height: auto;
+  filter: drop-shadow(0 0 18px rgba(0,255,65,0.55));
+  animation: float 6s ease-in-out infinite;
+  mask-image: radial-gradient(ellipse 75% 75% at 50% 50%, #000 60%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 75% 75% at 50% 50%, #000 60%, transparent 100%);
 }
+@keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-10px) } }
 
-.heroSub {
-  font-size: 12px;
-  letter-spacing: 3px;
-  color: var(--text-dim);
+.fileWin {
+  border: 1px solid var(--border-bright);
+  background: rgba(3, 12, 3, 0.86);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 0 40px var(--green-glow), inset 0 0 40px rgba(0,255,65,0.04);
 }
+.winBar { display: flex; align-items: center; gap: 10px; padding: 6px 12px; background: rgba(0,255,65,0.1); border-bottom: 1px solid var(--border); }
+.winIcon { font-size: 14px; }
+.winTitle { flex: 1; font-size: 12px; letter-spacing: 2px; }
+.winBtns { display: flex; gap: 5px; }
+.winBtns i { width: 10px; height: 10px; border: 1px solid var(--border-bright); display: block; }
 
-.heroActions { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
-
-/* ── Terminal directory listing ────────────────────── */
-.terminal {
-  position: relative;
-  z-index: 1;
-  border-top: 1px solid var(--border-bright);
-  border-bottom: 1px solid var(--border-bright);
-  background: rgba(3, 12, 3, 0.75);
-  backdrop-filter: blur(8px);
-  box-shadow: 0 0 40px var(--green-glow);
+.winBody { padding: 22px 24px 18px; display: flex; flex-direction: column; gap: 12px; }
+.boot { font-size: 12px; color: var(--text-dim); letter-spacing: 1px; min-height: 2.6em; }
+.title {
+  font-family: var(--vt); font-weight: normal; line-height: .9;
+  font-size: clamp(56px, 9vw, 104px); letter-spacing: 4px;
+  text-shadow: 0 0 20px var(--green), 0 0 60px rgba(0,255,65,.35);
 }
+.tag { font-size: 12px; letter-spacing: 2px; color: var(--text); opacity: .8; }
 
-.terminalInner {
-  max-width: 760px;
-  margin: 0 auto;
-  padding: 28px 20px 24px;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
+.search { display: flex; align-items: center; gap: 8px; border: 1px solid var(--border); padding: 6px 8px; background: rgba(0,0,0,.4); margin-top: 6px; }
+.search:focus-within { border-color: var(--border-bright); box-shadow: 0 0 14px var(--green-glow); }
+.prompt { font-size: 14px; }
+.search input { flex: 1; min-width: 0; background: none; border: none; outline: none; color: var(--green); font-family: var(--mono); font-size: 14px; }
+.search input::placeholder { color: var(--text-dim); }
+.search button { background: var(--green); color: #000; border: none; font-family: var(--mono); font-weight: bold; font-size: 12px; letter-spacing: 2px; padding: 6px 12px; }
+.search button:hover { box-shadow: 0 0 14px var(--green-glow-strong); }
 
-.termPath {
-  font-family: var(--vt);
-  font-size: 22px;
-  letter-spacing: 2px;
-  color: var(--green);
-  text-shadow: 0 0 10px var(--green-glow-strong);
-}
+.actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.primary, .ghost { text-decoration: none; font-size: 12px; letter-spacing: 2px; padding: 9px 16px; border: 1px solid var(--border-bright); transition: all var(--transition); }
+.primary { background: var(--green); color: #000; font-weight: bold; }
+.primary:hover { box-shadow: 0 0 20px var(--green-glow-strong); }
+.ghost { color: var(--green); }
+.ghost:hover { background: var(--green-glow); color: #fff; }
+.hint { font-size: 11px; color: var(--text-dim); letter-spacing: 1px; }
 
-.termSub {
-  font-size: 11px;
-  color: var(--text-dim);
-  letter-spacing: 1px;
-  margin-bottom: 10px;
-}
+.winStatus { display: flex; justify-content: space-between; padding: 5px 12px; border-top: 1px solid var(--border); font-size: 11px; color: var(--text-dim); letter-spacing: 2px; }
+.led { display: inline-block; width: 7px; height: 7px; background: var(--green); box-shadow: 0 0 8px var(--green); margin-right: 6px; animation: blink 1.4s step-end infinite; }
 
-.catList {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.catRow {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 5px 8px;
-  text-decoration: none;
+/* Directory CTA */
+.dirCta {
+  display: flex; flex-direction: column; gap: 6px; text-decoration: none;
+  border: 1px dashed var(--border-bright); padding: 22px 24px; background: rgba(3,12,3,.82);
   transition: all var(--transition);
-  font-size: 14px;
-  letter-spacing: 1px;
-  border: 1px solid transparent;
 }
-.catRow:hover {
-  background: var(--green-glow);
-  border-color: var(--border-bright);
-  box-shadow: 0 0 10px var(--green-glow);
+.dirCta:hover { border-style: solid; box-shadow: 0 0 30px var(--green-glow); background: rgba(0,255,65,.06); }
+.dirPath { font-family: var(--vt); font-size: 26px; letter-spacing: 2px; }
+.dirText { font-size: 12px; color: var(--text-dim); letter-spacing: 1px; }
+
+@media (max-width: 860px) {
+  .hero { grid-template-columns: 1fr; gap: 16px; padding-top: 28px; }
+  .shield { max-width: 240px; }
+  .main, .shelves { gap: 40px; }
 }
-
-.catBracket { color: var(--green); font-size: 13px; flex-shrink: 0; }
-.catLabel   { flex: 1; color: var(--green); letter-spacing: 2px; }
-.catCount   { color: var(--text-dim); font-size: 12px; flex-shrink: 0; }
-
-.termFooter {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-top: 14px;
-  padding-top: 10px;
-  border-top: 1px solid var(--border);
-  font-size: 11px;
-  color: var(--text-dim);
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.termHighlight { color: var(--green); letter-spacing: 1px; }
-
-.showAll {
-  color: var(--text-dim);
-  text-decoration: none;
-  font-size: 11px;
-  letter-spacing: 1px;
-  transition: color var(--transition);
-}
-.showAll:hover { color: var(--green); }
-
-/* ── Responsive ────────────────────────────────────── */
-@media (max-width: 640px) {
-  .hero { min-height: 240px; padding: 40px 16px 28px; }
-  .terminalInner { padding: 20px 16px; }
-  .catRow { font-size: 13px; }
+@media (max-width: 480px) {
+  .winBody { padding: 16px; }
+  .section { padding: 0 12px; }
+  .hero { padding-left: 12px; padding-right: 12px; }
 }
