@@ -1,0 +1,192 @@
+/* src/pages/Catalog.module.css */
+
+.main { flex: 1; display: flex; flex-direction: column; }
+
+/* ── Terminal search bar ──────────────────────────── */
+.searchBar {
+  background: rgba(5, 15, 5, 0.95);
+  border-bottom: 1px solid var(--border-bright);
+  box-shadow: 0 4px 20px var(--green-glow);
+  padding: 10px 20px;
+  flex-shrink: 0;
+}
+
+.searchForm {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.prompt {
+  font-size: 13px;
+  color: var(--green);
+  white-space: nowrap;
+  letter-spacing: 1px;
+}
+
+.searchInput {
+  flex: 1;
+  min-width: 140px;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--border-bright);
+  color: var(--green);
+  font-family: var(--mono);
+  font-size: 13px;
+  outline: none;
+  padding: 2px 6px;
+  letter-spacing: 1px;
+}
+.searchInput::placeholder { color: var(--text-dim); }
+
+.searchBtn, .clearBtn {
+  background: transparent;
+  border: 1px solid var(--border-bright);
+  color: var(--green);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 1px;
+  padding: 4px 10px;
+  transition: all var(--transition);
+  white-space: nowrap;
+}
+.searchBtn:hover { background: var(--green-glow); box-shadow: 0 0 10px var(--green-glow); }
+.clearBtn { border-color: var(--border); color: var(--text-dim); }
+.clearBtn:hover { color: var(--green); border-color: var(--border-bright); }
+
+.status {
+  font-size: 11px;
+  color: var(--text-dim);
+  letter-spacing: 2px;
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+/* ── Layout ───────────────────────────────────────── */
+.inner {
+  display: flex;
+  flex: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 20px;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+/* ── Sidebar ──────────────────────────────────────── */
+.sidebar {
+  width: 220px;
+  flex-shrink: 0;
+  border: 1px solid var(--border);
+  background: rgba(4, 13, 4, 0.8);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  position: sticky;
+  top: 70px;
+}
+
+.sideTitle {
+  font-size: 11px;
+  color: var(--text-dim);
+  letter-spacing: 1px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 4px;
+}
+
+.catList { list-style: none; display: flex; flex-direction: column; gap: 2px; }
+
+.catRow {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 6px;
+  background: none;
+  border: 1px solid transparent;
+  color: var(--green);
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-align: left;
+  transition: all var(--transition);
+}
+.catRow:hover {
+  background: var(--green-glow);
+  border-color: var(--border);
+}
+.catRow.active {
+  background: var(--green-glow);
+  border-color: var(--border-bright);
+  box-shadow: 0 0 8px var(--green-glow);
+}
+
+.catBracket { color: var(--green); flex-shrink: 0; font-size: 11px; }
+.catLabel   { flex: 1; }
+
+.showAll {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+  background: none;
+  border-left: none;
+  border-right: none;
+  border-bottom: none;
+  color: var(--text-dim);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-align: left;
+  transition: color var(--transition);
+  cursor: pointer;
+}
+.showAll:hover { color: var(--green); }
+
+/* ── Grid section ─────────────────────────────────── */
+.gridSection { flex: 1; min-width: 0; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 12px;
+}
+
+.loading, .empty {
+  color: var(--text-dim);
+  font-size: 13px;
+  letter-spacing: 2px;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.error {
+  font-size: 11px;
+  color: rgba(255,100,100,0.7);
+  letter-spacing: 1px;
+  padding: 8px;
+  border: 1px solid rgba(255,60,60,0.2);
+  background: rgba(255,0,0,0.04);
+  margin-bottom: 14px;
+}
+
+/* ── Responsive ───────────────────────────────────── */
+@media (max-width: 860px) {
+  .inner { flex-direction: column; gap: 16px; padding: 14px; }
+  .sidebar { width: 100%; position: static; }
+  .catList { flex-direction: row; flex-wrap: wrap; gap: 4px; }
+  .catRow { font-size: 11px; padding: 4px 8px; }
+  .sideTitle, .showAll { display: none; }
+}
+
+@media (max-width: 480px) {
+  .grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .searchBar { padding: 8px 12px; }
+  .prompt { display: none; }
+  .status { display: none; }
+}
