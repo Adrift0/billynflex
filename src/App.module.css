@@ -1,0 +1,47 @@
+/* src/App.module.css */
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+}
+
+.footer {
+  border-top: 1px solid var(--border);
+  margin-top: auto;
+  padding: 28px 20px;
+}
+
+.footerInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.footerBrand {
+  font-family: var(--vt);
+  font-size: 28px;
+  letter-spacing: 4px;
+  text-shadow: 0 0 10px var(--green);
+}
+
+.footerLinks {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.footerLinks a {
+  color: var(--text-dim);
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 1px;
+  transition: color var(--transition);
+}
+.footerLinks a:hover { color: var(--green); }
+
+.footerCopy { font-size: 10px; color: var(--text-dim); letter-spacing: 1px; }
