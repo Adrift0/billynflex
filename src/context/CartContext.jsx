@@ -1,5 +1,6 @@
 // src/context/CartContext.jsx
-import { createContext, useContext, useReducer, useCallback } from 'react';
+import { createContext, useContext, useReducer, useCallback, useState, useRef } from 'react';
+import { Toast } from '../components/Toast/Toast';
 
 const CartContext = createContext(null);
 
@@ -38,8 +39,16 @@ function cartReducer(state, action) {
 
 export function CartProvider({ children }) {
   const [state, dispatch] = useReducer(cartReducer, { items: [] });
+  const [toast, setToast] = useState({ show: false, message: '' });
+  const timer = useRef(null);
 
-  const addItem    = useCallback((item) => dispatch({ type: 'ADD', item }), []);
+  const addItem = useCallback((item) => {
+    dispatch({ type: 'ADD', item });
+    const name = item.title.split(/\s[—|-]\s/)[0].trim();
+    setToast({ show: true, message: `> ADDED: ${name.length > 32 ? name.slice(0, 32) + '...' : name}` });
+    clearTimeout(timer.current);
+    timer.current = setTimeout(() => setToast(t => ({ ...t, show: false })), 2200);
+  }, []);
   const removeItem = useCallback((index) => dispatch({ type: 'REMOVE', index }), []);
   const increment  = useCallback((index) => dispatch({ type: 'INCREMENT', index }), []);
   const decrement  = useCallback((index) => dispatch({ type: 'DECREMENT', index }), []);
@@ -51,6 +60,7 @@ export function CartProvider({ children }) {
   return (
     <CartContext.Provider value={{ items: state.items, addItem, removeItem, increment, decrement, clearCart, totalQty, totalPrice }}>
       {children}
+      <Toast message={toast.message} show={toast.show} />
     </CartContext.Provider>
   );
 }
