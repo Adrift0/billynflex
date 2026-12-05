@@ -1,0 +1,55 @@
+/* src/components/SeriesRow/SeriesRow.module.css */
+.row { display: flex; flex-direction: column; gap: 14px; }
+
+.head {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 8px;
+}
+.title {
+  font-family: var(--vt); font-size: clamp(24px, 4vw, 34px); letter-spacing: 3px;
+  text-shadow: 0 0 12px var(--green-glow-strong);
+  display: flex; align-items: center; gap: 10px; font-weight: normal;
+}
+.idx {
+  font-family: var(--mono); font-size: 11px; color: #000; background: var(--green);
+  padding: 2px 6px; letter-spacing: 1px;
+}
+.controls { display: flex; gap: 6px; align-items: center; }
+.arrow {
+  width: 32px; height: 30px; background: rgba(3,12,3,.8);
+  border: 1px solid var(--border-bright); color: var(--green);
+  font-family: var(--vt); font-size: 20px; transition: all var(--transition);
+}
+.arrow:hover { background: var(--green); color: #000; }
+.viewAll {
+  font-size: 12px; letter-spacing: 2px; text-decoration: none;
+  padding: 6px 12px; border: 1px solid var(--border-bright); color: var(--green);
+  background: rgba(3,12,3,.8); transition: all var(--transition); white-space: nowrap;
+}
+.viewAll:hover { background: var(--green-glow); box-shadow: 0 0 12px var(--green-glow-strong); color: #fff; }
+
+.track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 3 * 14px) / 4);
+  gap: 14px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0;
+  padding-bottom: 10px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--green) transparent;
+  overscroll-behavior-x: contain;
+}
+.track::-webkit-scrollbar { height: 6px; }
+.track::-webkit-scrollbar-thumb { background: var(--border-bright); }
+.cell { scroll-snap-align: start; display: flex; }
+.cell > * { flex: 1; }
+
+@media (max-width: 980px) { .track { grid-auto-columns: calc((100% - 2 * 14px) / 3); } }
+@media (max-width: 640px) {
+  .track { grid-auto-columns: 46%; gap: 10px; }
+  .arrow { display: none; }
+  .head { flex-wrap: wrap; }
+}
