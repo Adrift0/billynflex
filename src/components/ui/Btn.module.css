@@ -1,0 +1,50 @@
+/* src/components/ui/Btn.module.css */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 6px 14px;
+  border: 1px solid var(--border-bright);
+  background: transparent;
+  color: var(--green);
+  transition: all var(--transition);
+  white-space: nowrap;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.btn:hover {
+  background: var(--green-glow);
+  box-shadow: 0 0 14px var(--green-glow-strong);
+  color: #fff;
+}
+
+.btn:active { transform: translateY(1px); }
+
+.primary {
+  background: var(--green);
+  color: #000;
+  font-weight: bold;
+}
+
+.primary:hover {
+  background: #00ff80;
+  box-shadow: 0 0 20px var(--green-glow-strong);
+  color: #000;
+}
+
+.ghost {
+  border-color: transparent;
+  color: var(--text-dim);
+}
+
+.ghost:hover {
+  border-color: var(--border);
+  color: var(--green);
+}
