@@ -33,7 +33,7 @@ export function ProductCard({ product }) {
       </div>
 
       <div className={s.body}>
-        <p className={s.name}>{product.title}</p>
+        <p className={s.name}>{product.title.replace(/\s—\s/g, ' · ')}</p>
 
         <div className={s.footer}>
           <div className={s.prices}>
