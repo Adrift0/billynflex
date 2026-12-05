@@ -18,12 +18,10 @@ export function Navbar({ onCartOpen }) {
         <div className={s.inner}>
           {/* Logo */}
           <Link to="/" className={s.logo}>
-            <div className={`${s.logoIcon} glow-pulse`}>
-              CODED<br />CLOTH
-            </div>
+            <img className={s.logoImg} src={`${import.meta.env.BASE_URL}logo-shield.png`} alt="" aria-hidden="true" />
             <div className={s.logoText}>
               <span className={s.logoTitle}>billynFLEX</span>
-              <span className={s.logoSub}>// CODED CLOTHING</span>
+              <span className={s.logoSub}>C:\&gt; ENCRYPTED_APPAREL_</span>
             </div>
           </Link>
 
@@ -31,12 +29,12 @@ export function Navbar({ onCartOpen }) {
           <ul className={s.links}>
             <li><Link to="/" className={pathname === '/' ? s.active : ''}>Home</Link></li>
             <li><Link to="/catalog" className={pathname.startsWith('/catalog') ? s.active : ''}>Catalog</Link></li>
-            <li><a href="https://billynflex.myshopify.com" target="_blank" rel="noreferrer">Contact</a></li>
+            <li><a href="https://billynflex.myshopify.com/pages/contact" target="_blank" rel="noreferrer">Contact</a></li>
           </ul>
 
           {/* Actions */}
           <div className={s.actions}>
-            <Btn as={Link} to="/catalog" className={s.hideOnMobile}>+ CUSTOM REQUEST</Btn>
+            <Btn as="a" href="https://billynflex.myshopify.com/pages/contact" target="_blank" rel="noreferrer" className={s.hideOnMobile}>+ CUSTOM REQUEST</Btn>
             <div className={s.cartBtn}>
               <Btn onClick={onCartOpen}>🛒 CART</Btn>
               {totalQty > 0 && <span className={s.cartBadge}>{totalQty}</span>}
@@ -53,7 +51,7 @@ export function Navbar({ onCartOpen }) {
         <button className={s.mobileClose} onClick={close}>[ X ]</button>
         <Link to="/"         onClick={close}>HOME</Link>
         <Link to="/catalog"  onClick={close}>CATALOG</Link>
-        <a href="https://billynflex.myshopify.com" target="_blank" rel="noreferrer" onClick={close}>CONTACT</a>
+        <a href="https://billynflex.myshopify.com/pages/contact" target="_blank" rel="noreferrer" onClick={close}>CONTACT</a>
         <Btn style={{ marginTop: 16 }} onClick={() => { close(); onCartOpen(); }}>
           🛒 CART ({totalQty})
         </Btn>
