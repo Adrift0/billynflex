@@ -1,0 +1,65 @@
+/* src/index.css — Global styles & design tokens for billynFLEX */
+
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --green:             #00ff41;
+  --green-dim:         #00cc33;
+  --green-glow:        rgba(0, 255, 65, 0.15);
+  --green-glow-strong: rgba(0, 255, 65, 0.35);
+  --bg:                #030c03;
+  --bg2:               #050f05;
+  --card-bg:           #040d04;
+  --border:            rgba(0, 255, 65, 0.25);
+  --border-bright:     rgba(0, 255, 65, 0.65);
+  --text:              #b0ffb0;
+  --text-dim:          rgba(0, 255, 65, 0.45);
+  --mono:              'Share Tech Mono', monospace;
+  --vt:                'VT323', monospace;
+  --transition:        0.2s ease;
+
+  font: 16px/1.5 var(--mono);
+  color: var(--green);
+  background: var(--bg);
+  color-scheme: dark;
+  -webkit-font-smoothing: antialiased;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--green);
+  font-family: var(--mono);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0,0,0,0.07) 2px, rgba(0,0,0,0.07) 4px);
+  pointer-events: none;
+  z-index: 9999;
+}
+
+#root { width: 100%; min-height: 100svh; display: flex; flex-direction: column; }
+h1, h2, h3 { font-family: var(--vt); color: var(--green); }
+a { color: var(--green); }
+button { cursor: pointer; }
+
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+
+@keyframes blink    { 0%,100%{opacity:1} 50%{opacity:0} }
+@keyframes glowPulse { 0%,100%{box-shadow:0 0 10px var(--green-glow)} 50%{box-shadow:0 0 24px var(--green-glow-strong)} }
+@keyframes flicker  { 0%,100%{opacity:1} 92%{opacity:.95} 94%{opacity:1} 96%{opacity:.9} }
+@keyframes fadeSlideUp { from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:translateY(0)} }
+@keyframes spin { to{transform:rotate(360deg)} }
+
+.cursor        { animation: blink 1s step-end infinite; }
+.glow-pulse    { animation: glowPulse 3s ease-in-out infinite; }
+.flicker       { animation: flicker 7s infinite; }
+.fade-slide-up { animation: fadeSlideUp .35s ease both; }
