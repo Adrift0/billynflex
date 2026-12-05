@@ -1,29 +1,24 @@
 // src/pages/Catalog.jsx
-import { useState, useEffect, useRef, useCallback } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { ProductCard } from '../components/ProductCard/ProductCard';
 import { useProducts } from '../hooks/useProducts';
-import { useCart } from '../context/CartContext';
-import { useToast } from '../components/Toast/Toast';
-import { Toast } from '../components/Toast/Toast';
 import s from './Catalog.module.css';
-
-const SHOW_ALL_LABEL = 'show all';
 
 export default function Catalog() {
   const [searchParams, setSearchParams] = useSearchParams();
-  const [search, setSearch]   = useState('');
-  const [input, setInput]     = useState('');
+  const [search, setSearch]   = useState(searchParams.get('q') || '');
+  const [input, setInput]     = useState(searchParams.get('q') || '');
   const [filter, setFilter]   = useState(searchParams.get('type') || 'All');
-  const { toast, showToast }  = useToast();
-  const { addItem }           = useCart();
   const inputRef              = useRef(null);
 
-  // sync URL param -> filter on mount
+  // sync URL params when arriving from the homepage search box
   useEffect(() => {
     const t = searchParams.get('type');
+    const q = searchParams.get('q');
     if (t) setFilter(t);
-  }, []);
+    if (q !== null) { setSearch(q); setInput(q); }
+  }, [searchParams]);
 
   const { products, types, loading, error } = useProducts({ search, filter });
 
@@ -36,18 +31,6 @@ export default function Catalog() {
     setFilter(type);
     setSearchParams(type !== 'All' ? { type } : {}, { replace: true });
   };
-
-  // wrap addItem to show toast
-  const handleAdd = useCallback((product) => {
-    addItem({
-      variantId: product.variants?.[0]?.id ?? product.id,
-      title:     product.title,
-      price:     product.price,
-      image:     product.image,
-      handle:    product.handle,
-    });
-    showToast(`> ADDED: ${product.title.split('—')[0].trim().slice(0, 30)}...`);
-  }, [addItem, showToast]);
 
   return (
     <main className={s.main}>
@@ -70,7 +53,7 @@ export default function Catalog() {
             </button>
           )}
           <span className={s.status}>
-            {loading ? 'LOADING...' : `${products.length} item(s)${filter !== 'All' ? ` — ${filter}` : ''}`}
+            {loading ? 'LOADING...' : `${products.length} item(s)${filter !== 'All' ? ` · ${filter}` : ''}`}
           </span>
         </form>
       </div>
@@ -100,7 +83,7 @@ export default function Catalog() {
         {/* Product grid */}
         <section className={s.gridSection}>
           {error && (
-            <div className={s.error}>&gt; ERROR: {error} — showing cached data</div>
+            <div className={s.error}>&gt; ERROR: {error}. try again in a sec</div>
           )}
 
           {loading ? (
@@ -115,15 +98,13 @@ export default function Catalog() {
             <div className={s.grid} role="list">
               {products.map(p => (
                 <div key={p.id} role="listitem" className="fade-slide-up">
-                  <ProductCard product={p} onAdd={handleAdd} />
+                  <ProductCard product={p} />
                 </div>
               ))}
             </div>
           )}
         </section>
       </div>
-
-      <Toast message={toast.message} show={toast.show} />
     </main>
   );
 }
