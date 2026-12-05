@@ -1,32 +1,41 @@
 // src/hooks/useProducts.js
-import { useState, useEffect, useCallback } from 'react';
+// Loads up to 250 products once, then search + category filtering happen client-side (instant).
+import { useState, useEffect, useCallback, useMemo } from 'react';
 import { fetchProducts } from '../lib/shopify';
 
 export function useProducts({ search = '', filter = 'All' } = {}) {
-  const [allProducts, setAllProducts]     = useState([]);
-  const [loading, setLoading]             = useState(true);
-  const [error, setError]                 = useState(null);
+  const [allProducts, setAllProducts] = useState([]);
+  const [loading, setLoading]         = useState(true);
+  const [error, setError]             = useState(null);
 
   const load = useCallback(async () => {
     setLoading(true);
     setError(null);
     try {
-      const data = await fetchProducts({ first: 50, query: search || undefined });
-      setAllProducts(data);
+      setAllProducts(await fetchProducts({ first: 250 }));
     } catch (e) {
       setError(e.message);
     } finally {
       setLoading(false);
     }
-  }, [search]);
+  }, []);
 
   useEffect(() => { load(); }, [load]);
 
-  const products = filter && filter !== 'All'
-    ? allProducts.filter(p => p.type === filter)
-    : allProducts;
+  const products = useMemo(() => {
+    const terms = search.toLowerCase().split(/\s+/).filter(Boolean);
+    return allProducts.filter(p => {
+      if (filter && filter !== 'All' && p.type !== filter) return false;
+      if (!terms.length) return true;
+      const hay = `${p.title} ${p.type} ${(p.tags || []).join(' ')}`.toLowerCase();
+      return terms.every(t => hay.includes(t));
+    });
+  }, [allProducts, search, filter]);
 
-  const types = ['All', ...new Set(allProducts.map(p => p.type).filter(Boolean))];
+  const types = useMemo(
+    () => ['All', ...[...new Set(allProducts.map(p => p.type).filter(Boolean))].sort()],
+    [allProducts]
+  );
 
   return { products, types, loading, error, reload: load };
 }
