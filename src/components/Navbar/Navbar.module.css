@@ -28,6 +28,15 @@
   flex-shrink: 0;
 }
 
+.logoImg {
+  width: 62px;
+  height: auto;
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 8px rgba(0, 255, 65, 0.6));
+  transition: filter var(--transition), transform var(--transition);
+}
+.logo:hover .logoImg { filter: drop-shadow(0 0 14px rgba(0, 255, 65, 0.9)); transform: scale(1.05); }
+
 .logoIcon {
   width: 46px;
   height: 46px;
