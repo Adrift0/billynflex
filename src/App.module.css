@@ -6,11 +6,26 @@
   min-height: 100svh;
 }
 
+.layout { position: relative; z-index: 1; }
+
+.disclaimer {
+  margin-top: auto;
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 2px;
+  padding: 8px 16px;
+  color: #000;
+  background: var(--green);
+  box-shadow: 0 0 20px var(--green-glow-strong);
+}
+
 .footer {
   border-top: 1px solid var(--border);
-  margin-top: auto;
   padding: 28px 20px;
+  background: rgba(3, 12, 3, 0.9);
 }
+
+.footerLogo { width: 90px; height: auto; filter: drop-shadow(0 0 10px rgba(0,255,65,.5)); }
 
 .footerInner {
   max-width: 1200px;
