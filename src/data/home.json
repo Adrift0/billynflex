@@ -1,0 +1,456 @@
+{
+ "carousel": [
+  {
+   "src": "https://billynflex.myshopify.com/cdn/shop/t/6/assets/mudflaps-promo.jpg?v=99234779278485473201796141967",
+   "alt": "Show Me Your Mudflaps — click to shop the mudflaps series",
+   "href": "/pages/mudflaps-series"
+  },
+  {
+   "src": "https://billynflex.myshopify.com/cdn/shop/t/6/assets/thrillbilly-mud-club.jpg?v=21901750108948658091795918797",
+   "alt": "Thrillbilly Mud Club merch — click to shop",
+   "href": "/pages/thrillbilly"
+  },
+  {
+   "src": "https://billynflex.myshopify.com/cdn/shop/t/6/assets/gator-series.png?v=168679556975916208541795563073",
+   "alt": "Gator Howling Moon series — click to shop",
+   "href": "/pages/gator-series"
+  }
+ ],
+ "series": [
+  {
+   "key": "wasted",
+   "label": "WASTED SERIES",
+   "viewAll": "/collections/wasted",
+   "items": [
+    {
+     "handle": "spectaria-wasted-halloween-velveteen-plush-blanket",
+     "title": "Spectaria Wasted Halloween — Velveteen Plush Blanket",
+     "price": "28.64",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/16509705857430545646_2048.jpg?v=1790064617",
+     "type": "All Over Prints",
+     "available": true,
+     "variantId": 52716486066472
+    },
+    {
+     "handle": "wasted-gaming-meme-long-sleeve-t-shirt-bold-red-letters",
+     "title": "Wasted — Gaming Meme Long Sleeve T-Shirt | Bold Red Letters",
+     "price": "27.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/1233301081411871390_2048.jpg?v=1791014908",
+     "type": "Long-sleeve",
+     "available": true,
+     "variantId": 52709765349672
+    },
+    {
+     "handle": "vamprixa-wasted-halloween-unisex-t-shirt",
+     "title": "Vamprixa Wasted Halloween — Unisex T-Shirt",
+     "price": "23.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/17229163474788775396_2048.jpg?v=1791010239",
+     "type": "T-Shirt",
+     "available": true,
+     "variantId": 52499694846248
+    },
+    {
+     "handle": "wasted-halloween-velveteen-plush-blanket",
+     "title": "Wasted Halloween — Velveteen Plush Blanket",
+     "price": "28.64",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/12533987969936511019_2048.jpg?v=1790064747",
+     "type": "All Over Prints",
+     "available": true,
+     "variantId": 52716520079656
+    },
+    {
+     "handle": "spectaria-wasted-halloween-unisex-t-shirt",
+     "title": "Spectaria Wasted Halloween — Unisex T-Shirt",
+     "price": "23.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/557787681874392508_2048.jpg?v=1791010183",
+     "type": "T-Shirt",
+     "available": true,
+     "variantId": 52501628453160
+    },
+    {
+     "handle": "wasted-blood-maidens-velveteen-plush-blanket",
+     "title": "Wasted Blood Maidens — Velveteen Plush Blanket",
+     "price": "28.64",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/4603497690810001962_2048.jpg?v=1790064722",
+     "type": "All Over Prints",
+     "available": true,
+     "variantId": 52716511330600
+    },
+    {
+     "handle": "wasted-gaming-meme-tote-bag-bold-red-letters-1",
+     "title": "Wasted — Gaming Meme Tote Bag | Bold Red Letters",
+     "price": "24.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/3169758653476775153_2048.jpg?v=1791004741",
+     "type": "Bags",
+     "available": true,
+     "variantId": 67815044743464
+    },
+    {
+     "handle": "vamprixa-wasted-halloween-velveteen-plush-blanket",
+     "title": "Vamprixa Wasted Halloween — Velveteen Plush Blanket",
+     "price": "28.64",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/6974259061960655804_2048.jpg?v=1790064673",
+     "type": "All Over Prints",
+     "available": true,
+     "variantId": 52716503040296
+    }
+   ]
+  },
+  {
+   "key": "2077",
+   "label": "2077 CYBERPUNK",
+   "viewAll": "/collections/2077-tech-punk-cyber-girls",
+   "items": [
+    {
+     "handle": "2077-tech-punk-cyber-girls-ramona-lime-heavyweight-hoodie",
+     "title": "2077 Tech-Punk Cyber Girls — Ramona Lime — Heavyweight Hoodie",
+     "price": "37.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/17652175514644945590_2048.jpg?v=1791018345",
+     "type": "Hoodie",
+     "available": true,
+     "variantId": 67814057640232
+    },
+    {
+     "handle": "2077-tech-punk-cyber-girls-livewire-quickdraw-heavyweight-hoodie",
+     "title": "2077 Tech-Punk Cyber Girls — Livewire Quickdraw — Heavyweight Hoodie",
+     "price": "37.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/14776174258114211269_2048.jpg?v=1790961786",
+     "type": "Hoodie",
+     "available": true,
+     "variantId": 67814467666216
+    },
+    {
+     "handle": "2077-tech-punk-cyber-girls-ramona-emerald-heavyweight-hoodie",
+     "title": "2077 Tech-Punk Cyber Girls — Ramona Emerald — Heavyweight Hoodie",
+     "price": "37.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/473742180479864646_2048.jpg?v=1791017707",
+     "type": "Hoodie",
+     "available": true,
+     "variantId": 67814067962152
+    },
+    {
+     "handle": "2077-tech-punk-cyber-girls-crimson-reach-heavyweight-hoodie",
+     "title": "2077 Tech-Punk Cyber Girls — Crimson Reach — Heavyweight Hoodie",
+     "price": "37.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/4658531738951123058_2048.jpg?v=1791017244",
+     "type": "Hoodie",
+     "available": true,
+     "variantId": 67814485721384
+    },
+    {
+     "handle": "2077-tech-punk-cyber-girls-ember-spark-heavyweight-hoodie",
+     "title": "2077 Tech-Punk Cyber Girls — Ember Spark — Heavyweight Hoodie",
+     "price": "37.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/15077541098758308711_2048.jpg?v=1791017355",
+     "type": "Hoodie",
+     "available": true,
+     "variantId": 67814435815720
+    },
+    {
+     "handle": "2077-tech-punk-cyber-girls-ember-aura-heavyweight-hoodie",
+     "title": "2077 Tech-Punk Cyber Girls — Ember Aura — Heavyweight Hoodie",
+     "price": "37.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/15125306656516556321_2048.jpg?v=1790960821",
+     "type": "Hoodie",
+     "available": true,
+     "variantId": 67814453641512
+    },
+    {
+     "handle": "2077-tech-punk-cyber-girls-ramona-spotlight-heavyweight-hoodie",
+     "title": "2077 Tech-Punk Cyber Girls — Ramona Spotlight — Heavyweight Hoodie",
+     "price": "37.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/10880750073681160552_2048.jpg?v=1791018438",
+     "type": "Hoodie",
+     "available": true,
+     "variantId": 67813995938088
+    },
+    {
+     "handle": "2077-tech-punk-cyber-girls-ramona-duality-heavyweight-hoodie",
+     "title": "2077 Tech-Punk Cyber Girls — Ramona Duality — Heavyweight Hoodie",
+     "price": "37.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/4140617610292892637_2048.jpg?v=1791018409",
+     "type": "Hoodie",
+     "available": true,
+     "variantId": 67814029459752
+    }
+   ]
+  },
+  {
+   "key": "noods",
+   "label": "SEND NOODS",
+   "viewAll": "/collections/send-noods-ramen-girls",
+   "items": [
+    {
+     "handle": "send-noods-ramen-girls-kitsune-happy-hour-unisex-t-shirt",
+     "title": "Send Noods Ramen Girls — Kitsune Happy Hour — Unisex T-Shirt",
+     "price": "20.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/16486454539478847884_2048.jpg?v=1791260947",
+     "type": "T-Shirt",
+     "available": true,
+     "variantId": 67837382197544
+    },
+    {
+     "handle": "send-noods-ramen-girls-lavender-ladle-heavyweight-hoodie",
+     "title": "Send Noods Ramen Girls — Lavender Ladle — Heavyweight Hoodie",
+     "price": "37.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/14168722636717158809_2048.jpg?v=1791262764",
+     "type": "Hoodie",
+     "available": true,
+     "variantId": 67837459726632
+    },
+    {
+     "handle": "send-noods-ramen-girls-miso-steamy-heavyweight-hoodie",
+     "title": "Send Noods Ramen Girls — Miso Steamy — Heavyweight Hoodie",
+     "price": "37.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/11637310699218332192_2048.jpg?v=1791263858",
+     "type": "Hoodie",
+     "available": true,
+     "variantId": 67837346939176
+    },
+    {
+     "handle": "send-noods-ramen-girls-koi-bath-bombshell-unisex-t-shirt",
+     "title": "Send Noods Ramen Girls — Koi Bath Bombshell — Unisex T-Shirt",
+     "price": "20.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/13955088801527864753_2048.jpg?v=1791266723",
+     "type": "T-Shirt",
+     "available": true,
+     "variantId": 67837349265704
+    },
+    {
+     "handle": "send-noods-ramen-girls-miso-steamy-unisex-t-shirt",
+     "title": "Send Noods Ramen Girls — Miso Steamy — Unisex T-Shirt",
+     "price": "20.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/17787921356972155208_2048.jpg?v=1791263835",
+     "type": "T-Shirt",
+     "available": true,
+     "variantId": 67837341237544
+    },
+    {
+     "handle": "send-noods-ramen-girls-noodle-nirvana-womens-crop-top",
+     "title": "Send Noods Ramen Girls — Noodle Nirvana — Women's Crop Top",
+     "price": "23.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/11923708892214117470_2048.jpg?v=1791269105",
+     "type": "Tank Top",
+     "available": true,
+     "variantId": 67837467590952
+    },
+    {
+     "handle": "send-noods-ramen-girls-sake-splash-unisex-t-shirt",
+     "title": "Send Noods Ramen Girls — Sake Splash — Unisex T-Shirt",
+     "price": "20.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/17707297147207360632_2048.jpg?v=1791266921",
+     "type": "T-Shirt",
+     "available": true,
+     "variantId": 67837366108456
+    },
+    {
+     "handle": "send-noods-ramen-girls-pour-decisions-heavyweight-hoodie",
+     "title": "Send Noods Ramen Girls — Pour Decisions — Heavyweight Hoodie",
+     "price": "37.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/1781059194855967149_2048.jpg?v=1791259626",
+     "type": "Hoodie",
+     "available": true,
+     "variantId": 67837363093800
+    }
+   ]
+  },
+  {
+   "key": "getlucky",
+   "label": "GET LUCKY",
+   "viewAll": "/collections/get-lucky-collection",
+   "items": [
+    {
+     "handle": "get-lucky-brunette-clover-t-shirt",
+     "title": "Get Lucky Brunette Clover - T-shirt",
+     "price": "20.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/549465874761251638_2048.jpg?v=1791010061",
+     "type": "T-Shirt",
+     "available": true,
+     "variantId": 52744635547944
+    },
+    {
+     "handle": "get-lucky-goth-red-hoodie",
+     "title": "Get Lucky Goth Red - Hoodie",
+     "price": "37.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/6085132496942366320_2048.jpg?v=1790102858",
+     "type": "Hoodie",
+     "available": true,
+     "variantId": 52765390897448
+    },
+    {
+     "handle": "get-lucky-auburn-clover-t-shirt",
+     "title": "Get Lucky Auburn Clover - T-shirt",
+     "price": "20.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/664651121448986356_2048.jpg?v=1791010038",
+     "type": "T-Shirt",
+     "available": true,
+     "variantId": 52744733458728
+    },
+    {
+     "handle": "get-lucky-goth-red-t-shirt",
+     "title": "Get Lucky Goth Red - T-shirt",
+     "price": "20.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/9068458794418774969_2048.jpg?v=1791009880",
+     "type": "T-Shirt",
+     "available": true,
+     "variantId": 52765400662312
+    },
+    {
+     "handle": "get-lucky-goth-teal-hoodie",
+     "title": "Get Lucky Goth Teal - Hoodie",
+     "price": "37.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/2545808509285212337_2048.jpg?v=1791018584",
+     "type": "Hoodie",
+     "available": true,
+     "variantId": 52765271228712
+    },
+    {
+     "handle": "unisex-garment-dyed-t-shirt",
+     "title": "Get Lucky! - T-shirt",
+     "price": "21.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/7275545839917339067_2048.jpg?v=1791011304",
+     "type": "T-Shirt",
+     "available": true,
+     "variantId": 52364399608104
+    },
+    {
+     "handle": "get-lucky-blonde-clover-t-shirt",
+     "title": "Get Lucky Blonde Clover - T-shirt",
+     "price": "20.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/4761476392401595819_2048.jpg?v=1790134460",
+     "type": "T-Shirt",
+     "available": true,
+     "variantId": 52744798306600
+    },
+    {
+     "handle": "get-lucky-goth-silver-t-shirt",
+     "title": "Get Lucky Goth Silver - T-shirt",
+     "price": "20.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/17899906291008777683_2048.jpg?v=1790103190",
+     "type": "T-Shirt",
+     "available": true,
+     "variantId": 52765117612328
+    }
+   ]
+  },
+  {
+   "key": "gamer",
+   "label": "GAMER MEMES",
+   "viewAll": "/collections/gamer-memes",
+   "items": [
+    {
+     "handle": "i-paused-my-game-to-be-here-cotton-tote-bag-2",
+     "title": "I Paused My Game to Be Here Cotton Tote Bag",
+     "price": "25.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/17647450003637244898_2048.jpg?v=1795871265",
+     "type": "Bags",
+     "available": true,
+     "variantId": 68337391370536
+    },
+    {
+     "handle": "404-sleep-not-found-tote-bag-2",
+     "title": "404 Sleep Not Found Tote Bag",
+     "price": "24.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/10993168156470609637_2048.jpg?v=1791059558",
+     "type": "Bags",
+     "available": true,
+     "variantId": 67815044284712
+    },
+    {
+     "handle": "ctrl-alt-defeat-tote-bag-2",
+     "title": "CTRL ALT DEFEAT — Tote Bag",
+     "price": "24.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/9853268199286777982_2048.jpg?v=1791059553",
+     "type": "Bags",
+     "available": true,
+     "variantId": 67815044546856
+    },
+    {
+     "handle": "i-paused-my-game-to-be-here-cotton-tote-bag-1",
+     "title": "I Paused My Game to Be Here Cotton Tote Bag",
+     "price": "24.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/1615108494032032796_2048.jpg?v=1791059566",
+     "type": "Bags",
+     "available": true,
+     "variantId": 67815044153640
+    },
+    {
+     "handle": "404-sleep-not-found-tote-bag-3",
+     "title": "404 Sleep Not Found Tote Bag",
+     "price": "25.99",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/1435062776403462252_2048.jpg?v=1795871290",
+     "type": "Bags",
+     "available": true,
+     "variantId": 68337391436072
+    },
+    {
+     "handle": "ctrl-alt-defeat-funny-keyboard-nerd-velveteen-plush-blanket",
+     "title": "CTRL ALT DEFEAT — Funny Keyboard Nerd Velveteen Plush Blanket",
+     "price": "28.64",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/16023427958701690727_2048.jpg?v=1790064471",
+     "type": "All Over Prints",
+     "available": true,
+     "variantId": 52716436554024
+    },
+    {
+     "handle": "404-sleep-not-found-velveteen-plush-blanket",
+     "title": "404 Sleep Not Found — Velveteen Plush Blanket",
+     "price": "28.64",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/6450556862243103494_2048.jpg?v=1790064402",
+     "type": "All Over Prints",
+     "available": true,
+     "variantId": 52716419940648
+    },
+    {
+     "handle": "i-paused-my-game-to-be-here-velveteen-plush-blanket",
+     "title": "I Paused My Game to Be Here — Velveteen Plush Blanket",
+     "price": "28.64",
+     "compare": null,
+     "image": "https://cdn.shopify.com/s/files/1/0986/0078/0072/files/14364924243465072806_2048.jpg?v=1790064436",
+     "type": "All Over Prints",
+     "available": true,
+     "variantId": 52716428230952
+    }
+   ]
+  }
+ ]
+}
